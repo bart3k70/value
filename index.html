@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz</title>
+    <style>
+        div{
+            border: 1px solid black;
+            border-radius: 10px;
+            padding-inline: 10px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            background-color: rgba(144, 238, 144, 0.336);
+            display: inline-block   ;
+            margin: 0 auto;
+
+            }
+
+        body{text-align: center;}
+
+
+    </style>
+</head>
+<body>
+    <div>
+        <form action="">
+        <label for="kraj">Kraj</label>
+        <select name="kraj" id="kraj" required>
+            <option value="11">Polska</option>
+            <option value="22">Niemcy</option>
+            <option value="33">Węgry</option>
+        </select>
+<br><br>
+        <label for="Płeć">Płeć</label>
+        <select name="Płeć" id="Płeć" required>
+            <option value="44">Man</option>
+            <option value="55">Woman</option>
+            <option value="66">Anything else</option>
+        </select>
+<br><br>
+        <p>Czy posiada pan/pani męża/żone?</p>
+        <input type="radio" id="malz_tak" name="stan_cywilny" value="77"> 
+            <label for="malz_tak">Tak</label>
+    
+        <input type="radio" id="malz_nie" name="stan_cywilny" value="88">
+            <label for="malz_nie">Nie</label>
+<br><br>
+        <input type="reset" name="resetuj" id="reset" value="reset">
+            <input type="submit" name="wyslij" id="submit" value="submit">
+
+        </form>
+    </div>
+</body>
+</html>
